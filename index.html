@@ -1,806 +1,1052 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ravi Rameshkumar Mishra | Network Security Engineer & Cybersecurity Analyst</title>
-    <meta name="description" content="Portfolio of Ravi Rameshkumar Mishra, a Network Security Engineer and Cybersecurity Analyst based in Dublin, Ireland. MSc Cyber Security (1:1).">
-    
-    <!-- Google Fonts: Inter & JetBrains Mono -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    },
-                    colors: {
-                        obsidian: '#090d16',
-                        card: '#111827',
-                        borderDark: '#1f2937',
-                        cyberCyan: '#06b6d4',
-                        electricBlue: '#3b82f6',
-                        cyberEmerald: '#10b981',
-                    }
-                }
-            }
-        }
-    </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- Custom CSS for Animations & Glassmorphism -->
-    <style>
-        body {
-            background-color: #090d16;
-            color: #f3f4f6;
-            overflow-x: hidden;
-        }
-        
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #090d16;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #1f2937;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #06b6d4;
-        }
+  <!-- Primary SEO Meta Tags -->
+  <title>Ravi Rameshkumar Mishra | Network Security Engineer &amp; Cybersecurity Analyst</title>
+  <meta name="description" content="Official portfolio of Ravi Rameshkumar Mishra (Ravi Mishra), Network Security Engineer and Cybersecurity Analyst in Dublin, Ireland. MSc Cyber Security, NCI." />
+  <meta name="keywords" content="Ravi Rameshkumar Mishra, Ravi Mishra, Network Security Engineer, Cybersecurity Analyst, Dublin, BGP, MPLS, Splunk, QRadar, Microsoft Sentinel, CrowdStrike, Zero Trust, NCI" />
+  <meta name="author" content="Ravi Rameshkumar Mishra" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ravikakarot07.github.io/" />
 
-        /* Subtle Grid Overlay */
-        .bg-grid {
-            background-size: 40px 40px;
-            background-image: linear-gradient(to right, rgba(31, 41, 55, 0.25) 1px, transparent 1px),
-                              linear-gradient(to bottom, rgba(31, 41, 55, 0.25) 1px, transparent 1px);
-        }
+  <!-- Optional: Paste your Google Search Console verification tag right below when verifying -->
+  <!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE_HERE" /> -->
 
-        /* Card Hover Glow */
-        .cyber-card {
-            background-color: #111827;
-            border: 1px solid #1f2937;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        .cyber-card:hover {
-            border-color: rgba(6, 182, 212, 0.5);
-            box-shadow: 0 10px 30px -10px rgba(6, 182, 212, 0.15);
-            transform: translateY(-2px);
-        }
+  <!-- Open Graph / Social Sharing Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ravikakarot07.github.io/" />
+  <meta property="og:title" content="Ravi Rameshkumar Mishra | Network Security &amp; Cybersecurity Portfolio" />
+  <meta property="og:description" content="Network Security Engineer &amp; Cybersecurity Analyst based in Dublin, Ireland. 4+ years in enterprise networking, SOC operations, and applied security research." />
+  <meta property="og:site_name" content="Ravi Rameshkumar Mishra Portfolio" />
 
-        /* Pulse animation for status dot */
-        @keyframes pulse-emerald {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-            50% { box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
-        }
-        .status-dot {
-            animation: pulse-emerald 2s infinite;
-        }
+  <!-- JSON-LD Structured Data (Person Schema) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ravi Rameshkumar Mishra",
+    "alternateName": "Ravi Mishra",
+    "url": "https://ravikakarot07.github.io/",
+    "sameAs": [
+      "https://www.linkedin.com/in/ravi-mishra-nci/",
+      "https://github.com/RaviKakarot07"
+    ],
+    "jobTitle": "Network Security Engineer & Cybersecurity Analyst",
+    "description": "Network Security Engineer and Cybersecurity Analyst based in Dublin, Ireland with an MSc in Cyber Security (First Class Honors, 1:1) from the National College of Ireland.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dublin",
+      "addressCountry": "IE"
+    },
+    "alumniOf": [
+      {
+        "@type": "EducationalOrganization",
+        "name": "National College of Ireland"
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "Lokmanya Tilak College of Engineering"
+      }
+    ],
+    "knowsAbout": [
+      "Network Security",
+      "Cybersecurity Operations",
+      "BGP",
+      "MPLS",
+      "OSPF",
+      "Splunk",
+      "IBM QRadar",
+      "Microsoft Sentinel",
+      "CrowdStrike",
+      "Zero Trust Architecture",
+      "Python",
+      "MITRE ATT&CK"
+    ]
+  }
+  </script>
 
-        /* Filter Button Active State */
-        .filter-btn.active {
-            background-color: rgba(6, 182, 212, 0.15);
-            border-color: #06b6d4;
-            color: #06b6d4;
-        }
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
-        /* Project Card Transition */
-        .project-item {
-            transition: opacity 0.3s ease, transform 0.3s ease;
-        }
-        .project-item.hidden-item {
-            display: none;
-        }
-    </style>
+  <style>
+    :root {
+      --bg-primary: #070b14;
+      --bg-secondary: #0c1220;
+      --bg-card: rgba(15, 23, 42, 0.78);
+      --bg-card-hover: rgba(20, 31, 56, 0.92);
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --border-accent: rgba(56, 189, 248, 0.35);
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent-cyan: #38bdf8;
+      --accent-emerald: #10b981;
+      --accent-indigo: #818cf8;
+      --accent-amber: #f59e0b;
+      --glow-cyan: rgba(56, 189, 248, 0.16);
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --max-width: 1120px;
+      --transition: 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    #net-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.55;
+    }
+
+    .page-wrapper {
+      position: relative;
+      z-index: 1;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(7, 11, 20, 0.78);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-primary);
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent-emerald);
+      box-shadow: 0 0 10px var(--accent-emerald);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-cyan);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all var(--transition);
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent-cyan), #0284c7);
+      color: #04101d;
+      box-shadow: 0 4px 20px rgba(56, 189, 248, 0.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 26px rgba(56, 189, 248, 0.38);
+    }
+
+    .btn-secondary {
+      background: rgba(15, 23, 42, 0.85);
+      color: var(--text-primary);
+      border-color: var(--border-subtle);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--border-accent);
+      background: rgba(30, 41, 59, 0.9);
+      transform: translateY(-1px);
+    }
+
+    .btn-sm {
+      padding: 7px 13px;
+      font-size: 0.82rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 76px 0 56px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      color: #6ee7b7;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      margin-bottom: 22px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 0.95fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    h1.hero-name {
+      font-size: clamp(2.1rem, 4.4vw, 3.25rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      margin-bottom: 12px;
+      background: linear-gradient(120deg, #ffffff 15%, var(--accent-cyan) 65%, var(--accent-indigo) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-role {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.02rem;
+      color: var(--accent-cyan);
+      margin-bottom: 18px;
+    }
+
+    .hero-summary {
+      color: var(--text-secondary);
+      font-size: 1.03rem;
+      max-width: 620px;
+      margin-bottom: 28px;
+    }
+
+    .hero-summary strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      backdrop-filter: blur(10px);
+    }
+
+    .kpi-value {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .kpi-value span {
+      color: var(--accent-cyan);
+    }
+
+    .kpi-label {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    /* Terminal Card */
+    .terminal-card {
+      background: #090e1a;
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), 0 0 35px var(--glow-cyan);
+      overflow: hidden;
+    }
+
+    .terminal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      background: rgba(15, 23, 42, 0.95);
+      border-bottom: 1px solid var(--border-subtle);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .dot.r { background: #ef4444; }
+    .dot.y { background: #f59e0b; }
+    .dot.g { background: #10b981; }
+
+    .terminal-body {
+      padding: 20px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      line-height: 1.7;
+      color: #cbd5e1;
+    }
+
+    .t-prompt { color: var(--accent-emerald); }
+    .t-cmd { color: var(--accent-cyan); }
+    .t-key { color: var(--accent-indigo); }
+    .t-val { color: #f8fafc; }
+
+    /* Sections */
+    section.block {
+      padding: 64px 0;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .section-head {
+      margin-bottom: 34px;
+    }
+
+    .section-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-cyan);
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      color: var(--text-secondary);
+      margin-top: 6px;
+      max-width: 680px;
+    }
+
+    /* Timeline / Experience */
+    .exp-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      backdrop-filter: blur(10px);
+    }
+
+    .exp-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .exp-role {
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .exp-company {
+      color: var(--accent-cyan);
+      font-weight: 600;
+    }
+
+    .exp-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      background: rgba(30, 41, 59, 0.7);
+      padding: 5px 11px;
+      border-radius: 6px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .exp-list {
+      list-style: none;
+      display: grid;
+      gap: 11px;
+      margin-top: 14px;
+    }
+
+    .exp-list li {
+      position: relative;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .exp-list li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--accent-cyan);
+      font-weight: bold;
+    }
+
+    .exp-list strong {
+      color: var(--text-primary);
+    }
+
+    /* Filter Tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .filter-btn {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(15, 23, 42, 0.75);
+      color: var(--text-secondary);
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all var(--transition);
+      font-family: inherit;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: rgba(56, 189, 248, 0.14);
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all var(--transition);
+      backdrop-filter: blur(10px);
+    }
+
+    .project-card:hover {
+      border-color: var(--border-accent);
+      background: var(--bg-card-hover);
+      transform: translateY(-3px);
+    }
+
+    .project-card.hidden {
+      display: none;
+    }
+
+    .project-badge {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(129, 140, 248, 0.14);
+      color: #c7d2fe;
+      border: 1px solid rgba(129, 140, 248, 0.3);
+      margin-bottom: 12px;
+    }
+
+    .project-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+
+    .project-desc {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      margin-bottom: 16px;
+    }
+
+    .project-metric {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--accent-emerald);
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.22);
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 16px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      color: var(--text-secondary);
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid var(--border-subtle);
+      padding: 3px 9px;
+      border-radius: 5px;
+    }
+
+    /* Skills Matrix */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .skill-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      backdrop-filter: blur(10px);
+    }
+
+    .skill-box h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Education */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .edu-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+    }
+
+    .edu-degree {
+      font-weight: 700;
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .edu-school {
+      color: var(--accent-cyan);
+      font-size: 0.92rem;
+      margin-bottom: 8px;
+    }
+
+    .edu-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+    }
+
+    .edu-notes {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* Contact / Footer */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(14, 116, 144, 0.18));
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 34px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    footer {
+      padding: 30px 0 46px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #0f172a;
+      color: var(--accent-emerald);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .projects-grid,
+      .skills-grid,
+      .edu-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .kpi-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 48px;
+      }
+    }
+  </style>
 </head>
-<body class="antialiased selection:bg-cyberCyan/30 selection:text-cyan-200">
+<body>
+  <canvas id="net-canvas" aria-hidden="true"></canvas>
 
-    <!-- Sticky Glassmorphism Navigation -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-obsidian/80 backdrop-blur-md border-b border-borderDark/80">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16">
-                <!-- Brand / Logo -->
-                <a href="#hero" class="flex items-center space-x-2 group">
-                    <span class="font-mono text-cyberCyan font-bold text-lg tracking-tight">&gt;_ravi.sec</span>
-                </a>
+  <div class="page-wrapper">
+    <header>
+      <div class="container nav-inner">
+        <a href="#" class="brand">
+          <span class="brand-dot"></span>
+          <span>ravi.mishra // secops</span>
+        </a>
 
-                <!-- Desktop Navigation Links -->
-                <nav class="hidden md:flex items-center space-x-6 lg:space-x-8 text-sm font-medium text-gray-300">
-                    <a href="#about" class="hover:text-cyberCyan transition-colors">About</a>
-                    <a href="#experience" class="hover:text-cyberCyan transition-colors">Experience</a>
-                    <a href="#projects" class="hover:text-cyberCyan transition-colors">Projects</a>
-                    <a href="#skills" class="hover:text-cyberCyan transition-colors">Skills</a>
-                    <a href="#education" class="hover:text-cyberCyan transition-colors">Education</a>
-                    <a href="#contact" class="px-4 py-2 rounded-lg bg-cyberCyan/10 border border-cyberCyan/40 text-cyberCyan hover:bg-cyberCyan hover:text-obsidian font-mono text-xs font-semibold transition-all">Contact</a>
-                </nav>
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
 
-                <!-- Mobile Hamburger Button -->
-                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-gray-300 hover:text-white hover:bg-gray-800 focus:outline-none">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                    </svg>
-                </button>
-            </div>
+        <div class="nav-actions">
+          <a href="https://github.com/RaviKakarot07" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+          <a href="https://www.linkedin.com/in/ravi-mishra-nci/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">LinkedIn</a>
         </div>
-
-        <!-- Mobile Dropdown Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-card/95 backdrop-blur-xl border-b border-borderDark px-4 pt-2 pb-4 space-y-2">
-            <a href="#about" class="mobile-link block px-3 py-2 rounded-md text-gray-300 hover:text-cyberCyan hover:bg-gray-800/50">About</a>
-            <a href="#experience" class="mobile-link block px-3 py-2 rounded-md text-gray-300 hover:text-cyberCyan hover:bg-gray-800/50">Experience</a>
-            <a href="#projects" class="mobile-link block px-3 py-2 rounded-md text-gray-300 hover:text-cyberCyan hover:bg-gray-800/50">Projects</a>
-            <a href="#skills" class="mobile-link block px-3 py-2 rounded-md text-gray-300 hover:text-cyberCyan hover:bg-gray-800/50">Skills</a>
-            <a href="#education" class="mobile-link block px-3 py-2 rounded-md text-gray-300 hover:text-cyberCyan hover:bg-gray-800/50">Education</a>
-            <a href="#contact" class="mobile-link block px-3 py-2 rounded-md text-cyberCyan font-mono font-semibold bg-cyberCyan/10 border border-cyberCyan/30">Contact Me</a>
-        </div>
+      </div>
     </header>
 
-    <!-- 1. Hero Section with Animated Network Canvas -->
-    <section id="hero" class="relative min-h-screen flex flex-col justify-center pt-20 pb-12 overflow-hidden bg-grid">
-        <!-- Interactive Network Node Canvas -->
-        <canvas id="network-canvas" class="absolute inset-0 w-full h-full pointer-events-none opacity-60"></canvas>
-        
-        <!-- Subtle Radial Gradient Vignette -->
-        <div class="absolute inset-0 bg-gradient-to-b from-obsidian/40 via-transparent to-obsidian pointer-events-none"></div>
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <div class="status-pill">
+            <span>●</span>
+            <span>DUBLIN, IRELAND · OPEN TO NETWORK &amp; CYBERSECURITY ROLES</span>
+          </div>
 
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-            <div class="max-w-3xl">
-                <!-- Terminal Status Badge -->
-                <div class="inline-flex items-center space-x-2.5 px-3.5 py-1.5 rounded-full bg-card/90 border border-cyberEmerald/30 mb-6 shadow-lg">
-                    <span class="w-2.5 h-2.5 rounded-full bg-cyberEmerald status-dot"></span>
-                    <span class="font-mono text-xs sm:text-sm text-gray-300 tracking-wide">
-                        Available for Network &amp; Cybersecurity Roles • Dublin, Ireland
-                    </span>
+          <div class="hero-grid">
+            <div>
+              <h1 class="hero-name">Ravi Rameshkumar Mishra</h1>
+              <div class="hero-role">&gt; Network Security Engineer | Cybersecurity Analyst | MSc Cyber Security (1:1)</div>
+              <p class="hero-summary">
+                Bringing <strong>4 years of enterprise network and SOC experience</strong> at Capgemini alongside an
+                <strong>MSc in Cyber Security with First Class Honors (1:1)</strong> from the National College of Ireland.
+                Focused on resilient routing, threat detection, automated operations, and practical Zero Trust security.
+              </p>
+
+              <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">Explore Projects &amp; Research</a>
+                <a href="https://www.linkedin.com/in/ravi-mishra-nci/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn Profile</a>
+                <button type="button" class="btn btn-secondary" id="copy-email-btn">Copy Email</button>
+              </div>
+
+              <div class="kpi-strip">
+                <div class="kpi-card">
+                  <div class="kpi-value">4<span>+ yrs</span></div>
+                  <div class="kpi-label">Enterprise NetOps &amp; SOC</div>
                 </div>
+                <div class="kpi-card">
+                  <div class="kpi-value">70<span>%</span></div>
+                  <div class="kpi-label">Manual Effort Cut via Python</div>
+                </div>
+                <div class="kpi-card">
+                  <div class="kpi-value">99.73<span>%</span></div>
+                  <div class="kpi-label">CNN-LSTM IDS Accuracy</div>
+                </div>
+              </div>
+            </div>
 
-                <!-- Headline -->
-                <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight mb-4">
-                    Ravi Rameshkumar <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyberCyan to-electricBlue">Mishra</span>
-                </h1>
+            <div class="terminal-card" aria-label="Engineer profile summary">
+              <div class="terminal-header">
+                <div class="dots">
+                  <span class="dot r"></span>
+                  <span class="dot y"></span>
+                  <span class="dot g"></span>
+                </div>
+                <span>profile.json</span>
+              </div>
+              <div class="terminal-body">
+                <div><span class="t-prompt">$</span> <span class="t-cmd">cat profile.json</span></div>
+                <br />
+                <div>{</div>
+                <div>&nbsp;&nbsp;<span class="t-key">"name"</span>: <span class="t-val">"Ravi Rameshkumar Mishra"</span>,</div>
+                <div>&nbsp;&nbsp;<span class="t-key">"location"</span>: <span class="t-val">"Dublin, Ireland"</span>,</div>
+                <div>&nbsp;&nbsp;<span class="t-key">"degree"</span>: <span class="t-val">"MSc Cyber Security (1:1, NCI)"</span>,</div>
+                <div>&nbsp;&nbsp;<span class="t-key">"core_stack"</span>: [</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-val">"BGP / MPLS / OSPF / NGFW"</span>,</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-val">"Splunk / QRadar / Sentinel / EDR"</span>,</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="t-val">"Python / Bash / AWS / Zero Trust"</span></div>
+                <div>&nbsp;&nbsp;],</div>
+                <div>&nbsp;&nbsp;<span class="t-key">"awards"</span>: [<span class="t-val">"Pathfinder"</span>, <span class="t-val">"Best Employee of the Year"</span>]</div>
+                <div>}</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-                <!-- Subheadline -->
-                <p class="font-mono text-base sm:text-xl text-cyberCyan font-medium mb-6">
-                    Network Security Engineer | Cybersecurity Analyst | MSc Cyber Security (1:1)
+      <!-- Experience -->
+      <section id="experience" class="block">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag">// 01. Experience</span>
+            <h2 class="section-title">Production Network &amp; Security Operations</h2>
+            <p class="section-sub">24x7 enterprise and datacentre operations, vulnerability mitigation, automation, and team enablement.</p>
+          </div>
+
+          <article class="exp-card">
+            <div class="exp-top">
+              <div>
+                <div class="exp-role">Associate Consultant</div>
+                <div class="exp-company">Capgemini</div>
+              </div>
+              <div class="exp-meta">Nov 2021 – Aug 2025 · India</div>
+            </div>
+
+            <ul class="exp-list">
+              <li><strong>Zero-Day &amp; Vulnerability Response:</strong> Led mitigation actions for critical zero-day vulnerability <strong>CVE-2025-20333</strong> and executed <strong>50+ production network OS and firmware upgrades</strong> with structured change controls.</li>
+              <li><strong>High-Volume Incident &amp; Fault Triage:</strong> Triaged <strong>800+ security alerts and complex routing faults</strong> within a 6-week window in a demanding 24x7 on-call environment across enterprise and datacentre infrastructure.</li>
+              <li><strong>Network Automation &amp; Capacity Planning:</strong> Engineered a <strong>Python automation tool</strong> for asset lifecycle tracking and capacity planning, cutting manual operational effort by <strong>70%</strong>.</li>
+              <li><strong>Mentorship &amp; Knowledge Transfer:</strong> Mentored <strong>4 new associates and junior engineers</strong> (accelerating onboarding by ~30%), authored HLD/LLD diagrams and SOPs recognized by a Project Network Architect, and led a cross-KT initiative earning senior leadership recognition.</li>
+              <li><strong>Recognition:</strong> Awarded both the <strong>"Pathfinder"</strong> award and <strong>"Best Employee of the Year"</strong> for sustained operational excellence.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="block">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag">// 02. Projects &amp; Research</span>
+            <h2 class="section-title">Applied Security Labs, ML Detection &amp; Systems</h2>
+            <p class="section-sub">Hands-on research and engineering across Zero Trust architectures, deep learning IDS, virtualized network labs, and secure software.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All (4)</button>
+            <button type="button" class="filter-btn" data-filter="zero-trust">Zero Trust &amp; Cloud</button>
+            <button type="button" class="filter-btn" data-filter="ai-ids">AI / Intrusion Detection</button>
+            <button type="button" class="filter-btn" data-filter="appsec">AppSec &amp; Governance</button>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card" data-category="zero-trust">
+              <div>
+                <span class="project-badge">MSc Research Thesis · NCI</span>
+                <h3 class="project-title">Measuring the Cost of Zero Trust in Hybrid Enterprise Networks</h3>
+                <p class="project-desc">
+                  Evaluated performance and security trade-offs of enforcing Zero Trust policies across hybrid enterprise network topologies using a GNS3 testbed integrated with Open Policy Agent (OPA), Keycloak, and Envoy Proxy.
                 </p>
+              </div>
+              <div>
+                <div class="project-metric">Empirical latency, throughput &amp; policy-enforcement benchmarking</div>
+                <div class="tag-row">
+                  <span class="tag">GNS3</span>
+                  <span class="tag">Open Policy Agent</span>
+                  <span class="tag">Keycloak</span>
+                  <span class="tag">Envoy Proxy</span>
+                </div>
+              </div>
+            </article>
 
-                <!-- 2-Line Pitch -->
-                <p class="text-gray-400 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl">
-                    Delivering resilient enterprise network infrastructure, zero-trust architecture, and SOC incident response. Backed by <span class="text-gray-200 font-medium">4 years at Capgemini</span> and a <span class="text-gray-200 font-medium">First Class Honors (1:1) MSc in Cyber Security</span> from National College of Ireland.
+            <article class="project-card" data-category="ai-ids">
+              <div>
+                <span class="project-badge">Deep Learning · Network Security</span>
+                <h3 class="project-title">Hybrid CNN-LSTM Architecture for Intelligent Intrusion Detection</h3>
+                <p class="project-desc">
+                  Built and evaluated a hybrid convolutional and recurrent neural network in Python and PyTorch to detect network intrusions while testing cross-dataset generalization to guard against environment overfitting.
                 </p>
+              </div>
+              <div>
+                <div class="project-metric">99.73% accuracy (CICIDS2017) · 73.45% cross-dataset (UNSW-NB15)</div>
+                <div class="tag-row">
+                  <span class="tag">Python</span>
+                  <span class="tag">PyTorch</span>
+                  <span class="tag">CNN-LSTM</span>
+                  <span class="tag">IDS Analytics</span>
+                </div>
+              </div>
+            </article>
 
-                <!-- Hero Action Buttons -->
-                <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-12">
-                    <a href="#projects" class="inline-flex items-center px-6 py-3 rounded-lg bg-gradient-to-r from-cyberCyan to-electricBlue text-white font-semibold text-sm hover:opacity-90 transition-all shadow-lg shadow-cyan-500/20">
-                        View Projects
-                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-                    </a>
-                    <a href="https://www.linkedin.com/in/ravi-mishra-nci/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-5 py-3 rounded-lg bg-card border border-borderDark text-gray-200 hover:border-electricBlue hover:text-electricBlue font-medium text-sm transition-all">
-                        <svg class="w-4 h-4 mr-2 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                        LinkedIn
-                    </a>
-                    <a href="https://github.com/RaviKakarot07" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-5 py-3 rounded-lg bg-card border border-borderDark text-gray-200 hover:border-cyberCyan hover:text-cyberCyan font-medium text-sm transition-all">
-                        <svg class="w-4 h-4 mr-2 fill-current" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                        GitHub
-                    </a>
-                    <a href="#contact" class="inline-flex items-center px-5 py-3 rounded-lg bg-card border border-borderDark text-gray-200 hover:border-cyberEmerald hover:text-cyberEmerald font-medium text-sm transition-all">
-                        Contact Me
-                    </a>
+            <article class="project-card" data-category="zero-trust">
+              <div>
+                <span class="project-badge">Cloud Lab · Telemetry</span>
+                <h3 class="project-title">Remote AWS EC2 GNS3 Security &amp; Monitoring Testbed</h3>
+                <p class="project-desc">
+                  Provisioned a virtualized network security lab on a remote Ubuntu AWS EC2 instance combining pfSense firewalls, Cisco vIOS-L2 switching, Suricata IDS, CheckMK, and syslog-ng for packet inspection and centralized log analysis.
+                </p>
+              </div>
+              <div>
+                <div class="project-metric">End-to-end firewalling, IDS alerts &amp; centralized syslog pipeline</div>
+                <div class="tag-row">
+                  <span class="tag">AWS EC2</span>
+                  <span class="tag">pfSense</span>
+                  <span class="tag">Suricata IDS</span>
+                  <span class="tag">CheckMK</span>
+                  <span class="tag">syslog-ng</span>
                 </div>
-            </div>
+              </div>
+            </article>
 
-            <!-- Key Metrics Bar -->
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 pt-6 border-t border-borderDark/70">
-                <div class="cyber-card rounded-xl p-4 sm:p-5">
-                    <div class="font-mono text-2xl sm:text-3xl font-bold text-white mb-1">4+ Years</div>
-                    <div class="text-xs sm:text-sm text-gray-400">Enterprise Network &amp; SOC Experience</div>
+            <article class="project-card" data-category="appsec">
+              <div>
+                <span class="project-badge">Secure Engineering · Supply Chain</span>
+                <h3 class="project-title">Secure Java/MySQL App &amp; Public Sector Supply Chain Security</h3>
+                <p class="project-desc">
+                  Developed a Java and MySQL application (sad.db) hardened with BCrypt password hashing and SonarQube static analysis, alongside an IEEE-formatted research report on public-sector software supply chain security.
+                </p>
+              </div>
+              <div>
+                <div class="project-metric">BCrypt auth, static code quality gates &amp; dependency risk analysis</div>
+                <div class="tag-row">
+                  <span class="tag">Java</span>
+                  <span class="tag">MySQL</span>
+                  <span class="tag">BCrypt</span>
+                  <span class="tag">SonarQube</span>
+                  <span class="tag">IEEE</span>
                 </div>
-                <div class="cyber-card rounded-xl p-4 sm:p-5">
-                    <div class="font-mono text-2xl sm:text-3xl font-bold text-cyberCyan mb-1">70%</div>
-                    <div class="text-xs sm:text-sm text-gray-400">Manual Effort Reduced (Python Automation)</div>
-                </div>
-                <div class="cyber-card rounded-xl p-4 sm:p-5">
-                    <div class="font-mono text-2xl sm:text-3xl font-bold text-electricBlue mb-1">800+</div>
-                    <div class="text-xs sm:text-sm text-gray-400">Alerts &amp; Faults Triaged (6-Week Window)</div>
-                </div>
-                <div class="cyber-card rounded-xl p-4 sm:p-5">
-                    <div class="font-mono text-2xl sm:text-3xl font-bold text-cyberEmerald mb-1">99.73%</div>
-                    <div class="text-xs sm:text-sm text-gray-400">IDS Model Accuracy (CNN-LSTM)</div>
-                </div>
-            </div>
+              </div>
+            </article>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <!-- 2. About / Focus Section -->
-    <section id="about" class="py-20 bg-obsidian">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center space-x-3 mb-8">
-                <span class="font-mono text-cyberCyan text-sm font-semibold">01.</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">About &amp; Core Focus</h2>
-                <div class="h-px bg-borderDark flex-grow ml-4"></div>
+      <!-- Skills -->
+      <section id="skills" class="block">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag">// 03. Technical Capabilities</span>
+            <h2 class="section-title">Networking, Security Operations &amp; Automation</h2>
+            <p class="section-sub">Core protocols, security platforms, cloud infrastructure, automation scripting, and regulatory frameworks.</p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-box">
+              <h3>Routing, Switching &amp; Core Networking</h3>
+              <div class="tag-row">
+                <span class="tag">BGP</span>
+                <span class="tag">MPLS</span>
+                <span class="tag">OSPF</span>
+                <span class="tag">EIGRP</span>
+                <span class="tag">RIP</span>
+                <span class="tag">TCP/IP &amp; UDP</span>
+                <span class="tag">IPv4/IPv6</span>
+                <span class="tag">VLANs &amp; VXLAN</span>
+                <span class="tag">STP</span>
+                <span class="tag">NAT / DNS / DHCP</span>
+                <span class="tag">Cisco (IOS, ASR, Nexus, WLAN)</span>
+                <span class="tag">Juniper</span>
+              </div>
             </div>
 
-            <div class="cyber-card rounded-2xl p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
-                <div class="lg:col-span-2 space-y-4 text-gray-300 leading-relaxed text-base sm:text-lg">
-                    <p>
-                        I am a security-focused network engineer specializing in <span class="text-white font-medium">enterprise IP routing, SOC incident response, firewall &amp; zero-trust engineering, and Python-based automation</span>. I thrive in high-availability environments where diagnosing complex packet-level faults and mitigating critical vulnerabilities directly protect business continuity.
-                    </p>
-                    <p>
-                        During my tenure at Capgemini, I progressed through 24x7 production NOC/SOC operations, patching zero-day threats like <span class="font-mono text-cyberCyan text-sm">CVE-2025-20333</span>, leading large-scale firmware rollouts, and automating lifecycle reporting. Having completed my <span class="text-white font-medium">MSc in Cyber Security with First Class Honors (1:1)</span> in Dublin, I am eager to bring deep hands-on engineering and threat-defense expertise to a dynamic team in Ireland.
-                    </p>
-                </div>
-                <div class="bg-obsidian/80 border border-borderDark rounded-xl p-5 font-mono text-xs sm:text-sm space-y-3">
-                    <div class="flex items-center justify-between border-b border-borderDark pb-2">
-                        <span class="text-gray-400">profile.json</span>
-                        <span class="flex space-x-1.5">
-                            <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
-                            <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></span>
-                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
-                        </span>
-                    </div>
-                    <p><span class="text-cyberCyan">"location"</span>: <span class="text-emerald-400">"Dublin, Ireland"</span>,</p>
-                    <p><span class="text-cyberCyan">"degree"</span>: <span class="text-emerald-400">"MSc Cyber Security (1:1)"</span>,</p>
-                    <p><span class="text-cyberCyan">"focus"</span>: [</p>
-                    <p class="pl-4 text-gray-300">"Network Security",</p>
-                    <p class="pl-4 text-gray-300">"Zero Trust Architecture",</p>
-                    <p class="pl-4 text-gray-300">"SOC / Incident Response",</p>
-                    <p class="pl-4 text-gray-300">"Python Automation"</p>
-                    <p>]</p>
-                </div>
+            <div class="skill-box">
+              <h3>SOC, SIEM, EDR &amp; Network Security</h3>
+              <div class="tag-row">
+                <span class="tag">Splunk</span>
+                <span class="tag">IBM QRadar</span>
+                <span class="tag">Microsoft Sentinel</span>
+                <span class="tag">CrowdStrike</span>
+                <span class="tag">SOAR</span>
+                <span class="tag">Palo Alto NGFW</span>
+                <span class="tag">Cisco ASA &amp; Firepower</span>
+                <span class="tag">Cisco AnyConnect</span>
+                <span class="tag">F5 &amp; A10</span>
+                <span class="tag">Cisco ISE</span>
+                <span class="tag">Infoblox</span>
+                <span class="tag">Nessus</span>
+                <span class="tag">Burp Suite</span>
+                <span class="tag">Wireshark</span>
+              </div>
             </div>
+
+            <div class="skill-box">
+              <h3>Cloud, Systems &amp; Scripting</h3>
+              <div class="tag-row">
+                <span class="tag">AWS</span>
+                <span class="tag">Microsoft Azure</span>
+                <span class="tag">VMware</span>
+                <span class="tag">Linux / Unix</span>
+                <span class="tag">Windows Server / Client</span>
+                <span class="tag">Python</span>
+                <span class="tag">Bash / Shell</span>
+                <span class="tag">CheckMK</span>
+                <span class="tag">Datadog</span>
+                <span class="tag">ServiceNow</span>
+              </div>
+            </div>
+
+            <div class="skill-box">
+              <h3>Governance, Risk &amp; Frameworks</h3>
+              <div class="tag-row">
+                <span class="tag">NIST</span>
+                <span class="tag">NIS2</span>
+                <span class="tag">DORA</span>
+                <span class="tag">MITRE ATT&amp;CK</span>
+                <span class="tag">Data Governance</span>
+                <span class="tag">Incident Response</span>
+                <span class="tag">Cryptography</span>
+              </div>
+            </div>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <!-- 3. Experience Timeline -->
-    <section id="experience" class="py-20 bg-obsidian">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center space-x-3 mb-10">
-                <span class="font-mono text-cyberCyan text-sm font-semibold">02.</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Experience</h2>
-                <div class="h-px bg-borderDark flex-grow ml-4"></div>
+      <!-- Education -->
+      <section id="education" class="block">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-tag">// 04. Education</span>
+            <h2 class="section-title">Academic Foundation</h2>
+          </div>
+
+          <div class="edu-grid">
+            <div class="edu-card">
+              <div class="edu-degree">MSc in Cyber Security — First Class Honors (1:1)</div>
+              <div class="edu-school">National College of Ireland (NCI), Dublin</div>
+              <div class="edu-meta">Sep 2025 – Sep 2026</div>
+              <p class="edu-notes">
+                Modules in Security Fundamentals, Network Security &amp; Penetration Testing, Data Governance &amp; Sustainability, AI/ML in Cybersecurity, Cryptography, Incident Response &amp; Analytics, and Cloud Security.
+              </p>
             </div>
 
-            <div class="relative border-l-2 border-borderDark ml-3 sm:ml-6 space-y-10">
-                <!-- Capgemini Role -->
-                <div class="relative pl-8 sm:pl-12">
-                    <!-- Timeline Dot -->
-                    <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-obsidian border-2 border-cyberCyan shadow-[0_0_10px_rgba(6,182,212,0.8)]"></span>
-
-                    <div class="cyber-card rounded-2xl p-6 sm:p-8">
-                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
-                            <div>
-                                <h3 class="text-xl sm:text-2xl font-bold text-white">Associate Consultant</h3>
-                                <p class="text-cyberCyan font-medium text-base">Capgemini <span class="text-gray-500 mx-1">•</span> <span class="text-gray-400">Mumbai, India</span></p>
-                            </div>
-                            <span class="font-mono text-xs sm:text-sm text-gray-400 bg-obsidian border border-borderDark px-3 py-1 rounded-full self-start sm:self-auto">
-                                Nov 2021 – Aug 2025
-                            </span>
-                        </div>
-
-                        <!-- Award Badges -->
-                        <div class="flex flex-wrap gap-2 mb-6">
-                            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-mono font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/30">
-                                ★ Pathfinder Award
-                            </span>
-                            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-mono font-semibold bg-cyberEmerald/10 text-cyberEmerald border border-cyberEmerald/30">
-                                ★ Best Employee of the Year
-                            </span>
-                        </div>
-
-                        <!-- Bullet Points -->
-                        <ul class="space-y-3 text-gray-300 text-sm sm:text-base leading-relaxed">
-                            <li class="flex items-start">
-                                <span class="text-cyberCyan mr-3 mt-1 font-mono text-xs">▸</span>
-                                <span>Mitigated critical zero-day vulnerability <span class="font-mono text-white font-medium">CVE-2025-20333</span> across enterprise infrastructure, preventing potential remote exploitation and maintaining service integrity.</span>
-                            </li>
-                            <li class="flex items-start">
-                                <span class="text-cyberCyan mr-3 mt-1 font-mono text-xs">▸</span>
-                                <span>Executed <span class="text-white font-medium">50+ production network OS and firmware upgrades</span> across critical routing and switching hardware with minimal downtime.</span>
-                            </li>
-                            <li class="flex items-start">
-                                <span class="text-cyberCyan mr-3 mt-1 font-mono text-xs">▸</span>
-                                <span>Triaged <span class="text-white font-medium">800+ security alerts and complex routing faults</span> within a 6-week window in a high-pressure 24x7 on-call SOC/NOC environment.</span>
-                            </li>
-                            <li class="flex items-start">
-                                <span class="text-cyberCyan mr-3 mt-1 font-mono text-xs">▸</span>
-                                <span>Engineered a <span class="text-white font-medium">Python-based network automation and capacity-planning tool</span> for asset lifecycle tracking, reducing manual operational effort by <span class="font-mono text-cyberCyan font-bold">70%</span>.</span>
-                            </li>
-                            <li class="flex items-start">
-                                <span class="text-cyberCyan mr-3 mt-1 font-mono text-xs">▸</span>
-                                <span>Mentored 4 junior engineers/new associates, accelerating onboarding by <span class="font-mono text-cyberEmerald font-semibold">30%</span>, and led a cross-KT initiative improving team-wide threat-detection awareness.</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. Featured Projects & Research -->
-    <section id="projects" class="py-20 bg-obsidian">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-10">
-                <div class="flex items-center space-x-3 flex-grow">
-                    <span class="font-mono text-cyberCyan text-sm font-semibold">03.</span>
-                    <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Featured Projects &amp; Research</h2>
-                    <div class="h-px bg-borderDark flex-grow ml-4 hidden sm:block"></div>
-                </div>
-            </div>
-
-            <!-- Interactive Filter Tabs -->
-            <div class="flex flex-wrap gap-2 mb-8" id="project-filters">
-                <button data-filter="all" class="filter-btn active px-4 py-2 rounded-lg border border-borderDark bg-card text-gray-300 font-mono text-xs sm:text-sm transition-all hover:border-cyberCyan/60">
-                    All Projects
-                </button>
-                <button data-filter="security" class="filter-btn px-4 py-2 rounded-lg border border-borderDark bg-card text-gray-300 font-mono text-xs sm:text-sm transition-all hover:border-cyberCyan/60">
-                    Security &amp; Zero Trust
-                </button>
-                <button data-filter="aiml" class="filter-btn px-4 py-2 rounded-lg border border-borderDark bg-card text-gray-300 font-mono text-xs sm:text-sm transition-all hover:border-cyberCyan/60">
-                    AI / ML
-                </button>
-                <button data-filter="networking" class="filter-btn px-4 py-2 rounded-lg border border-borderDark bg-card text-gray-300 font-mono text-xs sm:text-sm transition-all hover:border-cyberCyan/60">
-                    Networking &amp; Cloud
-                </button>
-            </div>
-
-            <!-- Projects Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-grid">
-                
-                <!-- Project 1: MSc Thesis -->
-                <article class="project-item cyber-card rounded-2xl p-6 flex flex-col justify-between" data-category="security networking">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="font-mono text-xs text-cyberEmerald bg-cyberEmerald/10 border border-cyberEmerald/30 px-2.5 py-1 rounded">MSc Thesis</span>
-                            <svg class="w-5 h-5 text-cyberCyan" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Measuring the Cost of Zero Trust</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
-                            Empirical evaluation of performance and security trade-offs in hybrid enterprise networks using a custom GNS3 testbed integrated with Open Policy Agent (OPA), Keycloak, and Envoy Proxy.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-4 border-t border-borderDark/60">
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">GNS3</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">OPA</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">Keycloak</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">Envoy Proxy</span>
-                    </div>
-                </article>
-
-                <!-- Project 2: CNN-LSTM IDS -->
-                <article class="project-item cyber-card rounded-2xl p-6 flex flex-col justify-between" data-category="aiml security">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="font-mono text-xs text-electricBlue bg-electricBlue/10 border border-electricBlue/30 px-2.5 py-1 rounded">AI / Deep Learning</span>
-                            <svg class="w-5 h-5 text-electricBlue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path></svg>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Hybrid CNN-LSTM Network Intrusion Detection</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
-                            Built a deep learning IDS pipeline in Python &amp; PyTorch achieving <span class="text-white font-semibold">99.73% accuracy</span> on CICIDS2017 and <span class="text-white font-semibold">73.45%</span> cross-dataset validation accuracy on UNSW-NB15.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-4 border-t border-borderDark/60">
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">Python</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">PyTorch</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">CICIDS2017</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">UNSW-NB15</span>
-                    </div>
-                </article>
-
-                <!-- Project 3: Cloud GNS3 Lab -->
-                <article class="project-item cyber-card rounded-2xl p-6 flex flex-col justify-between" data-category="networking security">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="font-mono text-xs text-cyberCyan bg-cyberCyan/10 border border-cyberCyan/30 px-2.5 py-1 rounded">Cloud Infrastructure</span>
-                            <svg class="w-5 h-5 text-cyberCyan" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Cloud-Hosted GNS3 Security Testbed</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
-                            Virtualized network security lab deployed on a remote Ubuntu AWS EC2 instance, pairing pfSense firewalls, Cisco vIOS-L2 switches, Suricata IDS, CheckMK monitoring, and syslog-ng logging.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-4 border-t border-borderDark/60">
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">AWS EC2</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">pfSense</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">Suricata IDS</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">CheckMK</span>
-                    </div>
-                </article>
-
-                <!-- Project 4: Secure Bookshop -->
-                <article class="project-item cyber-card rounded-2xl p-6 flex flex-col justify-between" data-category="security">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="font-mono text-xs text-cyberEmerald bg-cyberEmerald/10 border border-cyberEmerald/30 px-2.5 py-1 rounded">AppSec</span>
-                            <svg class="w-5 h-5 text-cyberEmerald" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Secure Bookshop Application</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
-                            Full-stack Java &amp; MySQL web application hardened with BCrypt password hashing, parameterized queries, and continuous static code analysis (SAST) via SonarQube.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-4 border-t border-borderDark/60">
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">Java</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">MySQL</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">BCrypt</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">SonarQube</span>
-                    </div>
-                </article>
-
-                <!-- Project 5: Supply Chain Security -->
-                <article class="project-item cyber-card rounded-2xl p-6 flex flex-col justify-between" data-category="security">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="font-mono text-xs text-purple-400 bg-purple-500/10 border border-purple-500/30 px-2.5 py-1 rounded">Research Paper</span>
-                            <svg class="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-2">Government &amp; Public Sector Supply Chain Security</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
-                            In-depth academic research report examining dependency management, third-party vendor exposure, and supply chain risk mitigation formatted in IEEE two-column standard.
-                        </p>
-                    </div>
-                    <div class="flex flex-wrap gap-2 pt-4 border-t border-borderDark/60">
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">IEEE Format</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">Supply Chain</span>
-                        <span class="font-mono text-[11px] text-gray-300 bg-obsidian px-2 py-1 rounded border border-borderDark">GRC</span>
-                    </div>
-                </article>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. Technical Skills Matrix -->
-    <section id="skills" class="py-20 bg-obsidian">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center space-x-3 mb-10">
-                <span class="font-mono text-cyberCyan text-sm font-semibold">04.</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Technical Skills Matrix</h2>
-                <div class="h-px bg-borderDark flex-grow ml-4"></div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                
-                <!-- Card 1: Networking & Routing -->
-                <div class="cyber-card rounded-2xl p-6 sm:p-8">
-                    <div class="flex items-center space-x-3 mb-5">
-                        <div class="p-2.5 rounded-lg bg-cyberCyan/10 text-cyberCyan border border-cyberCyan/20">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
-                        </div>
-                        <h3 class="text-lg sm:text-xl font-bold text-white">Networking &amp; Routing</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">BGP</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">MPLS</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">OSPF</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">EIGRP</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">RIP</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">TCP/IP</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">VLANs</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">VXLAN</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">STP</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">NAT</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">DNS / DHCP</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-cyberCyan/30 font-mono text-xs text-cyberCyan">Cisco (IOS, ASR, Nexus, WLAN)</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-cyberCyan/30 font-mono text-xs text-cyberCyan">Juniper</span>
-                    </div>
-                </div>
-
-                <!-- Card 2: Security, SIEM & EDR -->
-                <div class="cyber-card rounded-2xl p-6 sm:p-8">
-                    <div class="flex items-center space-x-3 mb-5">
-                        <div class="p-2.5 rounded-lg bg-cyberEmerald/10 text-cyberEmerald border border-cyberEmerald/20">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
-                        </div>
-                        <h3 class="text-lg sm:text-xl font-bold text-white">Security, SIEM &amp; EDR</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-cyberEmerald/30 font-mono text-xs text-cyberEmerald">Splunk</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-cyberEmerald/30 font-mono text-xs text-cyberEmerald">QRadar</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-cyberEmerald/30 font-mono text-xs text-cyberEmerald">Microsoft Sentinel</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">CrowdStrike</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">SOAR</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">Palo Alto NGFW</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">Cisco ASA / Firepower / ISE</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">Suricata</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">Wireshark</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">Nessus</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">Burp Suite</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">F5 / A10</span>
-                    </div>
-                </div>
-
-                <!-- Card 3: Cloud, Systems & Automation -->
-                <div class="cyber-card rounded-2xl p-6 sm:p-8">
-                    <div class="flex items-center space-x-3 mb-5">
-                        <div class="p-2.5 rounded-lg bg-electricBlue/10 text-electricBlue border border-electricBlue/20">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                        </div>
-                        <h3 class="text-lg sm:text-xl font-bold text-white">Cloud, Systems &amp; Automation</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-electricBlue/30 font-mono text-xs text-electricBlue">AWS</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-electricBlue/30 font-mono text-xs text-electricBlue">Azure</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">VMware</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">Linux / Unix</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">Windows Server</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-electricBlue/30 font-mono text-xs text-electricBlue">Python</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">Bash / Shell</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">GNS3</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">CheckMK</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">Datadog</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">ServiceNow</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">Infoblox</span>
-                    </div>
-                </div>
-
-                <!-- Card 4: Governance & Frameworks -->
-                <div class="cyber-card rounded-2xl p-6 sm:p-8">
-                    <div class="flex items-center space-x-3 mb-5">
-                        <div class="p-2.5 rounded-lg bg-purple-500/10 text-purple-400 border border-purple-500/20">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                        </div>
-                        <h3 class="text-lg sm:text-xl font-bold text-white">Governance &amp; Frameworks</h3>
-                    </div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">NIST</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">NIS2</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-borderDark font-mono text-xs text-gray-300">DORA</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-purple-500/30 font-mono text-xs text-purple-300">MITRE ATT&amp;CK</span>
-                        <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-purple-500/30 font-mono text-xs text-purple-300">Zero Trust Architecture</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- 6. Education & Honors -->
-    <section id="education" class="py-20 bg-obsidian">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center space-x-3 mb-10">
-                <span class="font-mono text-cyberCyan text-sm font-semibold">05.</span>
-                <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Education &amp; Honors</h2>
-                <div class="h-px bg-borderDark flex-grow ml-4"></div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- MSc -->
-                <div class="cyber-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-3">
-                            <span class="font-mono text-xs text-cyberEmerald bg-cyberEmerald/10 border border-cyberEmerald/30 px-2.5 py-1 rounded">First Class Honors (1:1)</span>
-                            <span class="font-mono text-xs text-gray-400">Sep 2025 – Sep 2026</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-1">MSc in Cyber Security</h3>
-                        <p class="text-cyberCyan font-medium text-sm mb-3">National College of Ireland, Dublin</p>
-                        <p class="text-gray-400 text-sm leading-relaxed">
-                            Specialized in Zero Trust Architecture, Network Intrusion Detection (Deep Learning), Cloud Security Engineering, and Governance/Compliance frameworks.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- B.E. -->
-                <div class="cyber-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-3">
-                            <span class="font-mono text-xs text-electricBlue bg-electricBlue/10 border border-electricBlue/30 px-2.5 py-1 rounded">2:1 Equivalent</span>
-                            <span class="font-mono text-xs text-gray-400">2017 – 2021</span>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-1">Bachelor of Engineering in Computer Engineering</h3>
-                        <p class="text-cyberCyan font-medium text-sm mb-3">Lokmanya Tilak College of Engineering, India</p>
-                        <p class="text-gray-400 text-sm leading-relaxed">
-                            Core foundation in Computer Networks, Operating Systems, Database Management, Cryptography, and Software Engineering.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 7. Contact Section & Footer -->
-    <section id="contact" class="py-20 bg-obsidian border-t border-borderDark/60">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <span class="font-mono text-cyberCyan text-sm font-semibold">06. What's Next?</span>
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-4 tracking-tight">Get In Touch</h2>
-            <p class="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
-                I am actively seeking full-time <span class="text-gray-200 font-medium">Network Security Engineer</span>, <span class="text-gray-200 font-medium">Network Engineer</span>, and <span class="text-gray-200 font-medium">Cybersecurity Analyst</span> opportunities in Ireland. Whether you have a role in mind or want to discuss network defense, feel free to reach out!
-            </p>
-
-            <!-- Click-to-Copy Email Card -->
-            <div class="inline-flex flex-col sm:flex-row items-center gap-3 p-2 rounded-2xl bg-card border border-borderDark mb-8 shadow-xl">
-                <a href="mailto:ravi.mishrarrm7@gmail.com" class="px-4 py-2 font-mono text-sm sm:text-base text-gray-200 hover:text-cyberCyan transition-colors">
-                    ravi.mishrarrm7@gmail.com
-                </a>
-                <button id="copy-email-btn" onclick="copyEmail()" class="inline-flex items-center px-5 py-2.5 rounded-xl bg-cyberCyan/15 border border-cyberCyan/40 text-cyberCyan hover:bg-cyberCyan hover:text-obsidian font-mono text-xs sm:text-sm font-semibold transition-all cursor-pointer">
-                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
-                    <span id="copy-btn-text">Copy Email</span>
-                </button>
-            </div>
-
-            <!-- Direct Social Buttons -->
-            <div class="flex flex-wrap justify-center gap-4">
-                <a href="https://www.linkedin.com/in/ravi-mishra-nci/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-6 py-3 rounded-xl bg-card border border-borderDark text-gray-200 hover:border-electricBlue hover:text-electricBlue font-medium text-sm transition-all">
-                    <svg class="w-4 h-4 mr-2 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                    Connect on LinkedIn
-                </a>
-                <a href="https://github.com/RaviKakarot07" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-6 py-3 rounded-xl bg-card border border-borderDark text-gray-200 hover:border-cyberCyan hover:text-cyberCyan font-medium text-sm transition-all">
-                    <svg class="w-4 h-4 mr-2 fill-current" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                    Explore GitHub
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="py-8 bg-obsidian border-t border-borderDark/50 text-center">
-        <p class="font-mono text-xs text-gray-500">
-            &copy; 2026 Ravi Rameshkumar Mishra • Built for Network &amp; Security Engineering
-        </p>
-    </footer>
-
-    <!-- Toast Notification for Copy Email -->
-    <div id="toast" class="fixed bottom-6 right-6 z-50 px-4 py-3 rounded-xl bg-cyberEmerald/95 text-obsidian font-mono text-xs font-bold shadow-2xl transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none flex items-center space-x-2">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
-        <span>Copied: ravi.mishrarrm7@gmail.com</span>
-    </div>
-
-    <!-- JavaScript for Interactivity & Animated Network Canvas -->
-    <script>
-        // 1. Mobile Navigation Toggle
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const mobileLinks = document.querySelectorAll('.mobile-link');
-
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
-        });
-
-        // 2. Interactive Project Filters
-        const filterButtons = document.querySelectorAll('.filter-btn');
-        const projectItems = document.querySelectorAll('.project-item');
-
-        filterButtons.forEach(btn => {
-            btn.addEventListener('click', () => {
-                // Update active button state
-                filterButtons.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-
-                const filterValue = btn.getAttribute('data-filter');
-
-                projectItems.forEach(item => {
-                    const categories = item.getAttribute('data-category');
-                    if (filterValue === 'all' || categories.includes(filterValue)) {
-                        item.classList.remove('hidden-item');
-                    } else {
-                        item.classList.add('hidden-item');
-                    }
-                });
-            });
-        });
-
-        // 3. Click-to-Copy Email with Toast Feedback (Using execCommand fallback)
-        function copyEmail() {
-            const email = 'ravi.mishrarrm7@gmail.com';
-            const textArea = document.createElement('textarea');
-            textArea.value = email;
-            textArea.style.position = 'fixed';
-            textArea.style.opacity = '0';
-            document.body.appendChild(textArea);
-            textArea.focus();
-            textArea.select();
-
-            try {
-                document.execCommand('copy');
-                showToast();
-                const btnText = document.getElementById('copy-btn-text');
-                btnText.textContent = 'Copied!';
-                setTimeout(() => {
-                    btnText.textContent = 'Copy Email';
-                }, 2000);
-            } catch (err) {
-                console.error('Failed to copy email:', err);
-            } finally {
-                document.body.removeChild(textArea);
-            }
-        }
-
-        function showToast() {
-            const toast = document.getElementById('toast');
-            toast.classList.remove('translate-y-20', 'opacity-0');
-            setTimeout(() => {
-                toast.classList.add('translate-y-20', 'opacity-0');
-            }, 2500);
-        }
-
-        // 4. Subtle Animated Network-Node Canvas Background in Hero
-        const canvas = document.getElementById('network-canvas');
-        const ctx = canvas.getContext('2d');
-        let particles = [];
-        const maxDistance = 135;
-
-        function resizeCanvas() {
-            canvas.width = canvas.offsetWidth;
-            canvas.height = canvas.offsetHeight;
-        }
-
-        class Particle {
-            constructor() {
-                this.x = Math.random() * canvas.width;
-                this.y = Math.random() * canvas.height;
-                this.vx = (Math.random() - 0.5) * 0.45;
-                this.vy = (Math.random() - 0.5) * 0.45;
-                this.radius = Math.random() * 1.8 + 1;
-            }
-            update() {
-                this.x += this.vx;
-                this.y += this.vy;
-                if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
-                if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
-            }
-            draw() {
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-                ctx.fillStyle = 'rgba(6, 182, 212, 0.55)';
-                ctx.fill();
-            }
-        }
-
-        function initParticles() {
-            particles = [];
-            const count = Math.min(Math.floor((canvas.width * canvas.height) / 18000), 65);
-            for (let i = 0; i < count; i++) {
-                particles.push(new Particle());
-            }
-        }
-
-        function animateNetwork() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-            for (let i = 0; i < particles.length; i++) {
-                particles[i].update();
-                particles[i].draw();
-
-                for (let j = i + 1; j < particles.length; j++) {
-                    const dx = particles[i].x - particles[j].x;
-                    const dy = particles[i].y - particles[j].y;
-                    const dist = Math.sqrt(dx * dx + dy * dy);
-
-                    if (dist < maxDistance) {
-                        const opacity = (1 - dist / maxDistance) * 0.25;
-                        ctx.beginPath();
-                        ctx.moveTo(particles[i].x, particles[i].y);
-                        ctx.lineTo(particles[j].x, particles[j].y);
-                        ctx.strokeStyle = `rgba(6, 182, 212, ${opacity})`;
-                        ctx.lineWidth = 0.8;
-                        ctx.stroke();
-                    }
-                }
-            }
-            requestAnimationFrame(animateNetwork);
-        }
-
-        window.addEventListener('resize', () => {
-            resizeCanvas();
-            initParticles();
-        });
-
-        window.addEventListener('load', () => {
-            resizeCanvas();
-            initParticles();
-            animateNetwork();
-        });
-    </script>
-</body>
-</html>
+            <div class="edu
